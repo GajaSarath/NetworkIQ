@@ -1,0 +1,8 @@
+{
+  "name": "NetworkIQ",
+  "description": "AI-powered supply chain inventory allocation, demand forecasting, fulfillment optimization, and bottleneck diagnostic platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
